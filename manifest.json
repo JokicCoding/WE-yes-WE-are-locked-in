@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Clocked",
+  "version": "1.2",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.instagram.com/*",
+        "*://*.tiktok.com/*",
+        "*://*.twitter.com/*",
+        "*://*.x.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["igbro.png", "style.css", "cloud1.png", "cloud2.png", "cloud3.png"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "action": {
+    "default_popup": "content.html"
+  }
+}
